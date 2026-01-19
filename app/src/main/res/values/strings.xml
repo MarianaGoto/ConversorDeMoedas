@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ConversorDeMoedas</string>
+    <string name="conversor_de_moedas">Conversor de Moedas</string>
+    <string name="digite_o_valor_e_escolha_as_moedas">Digite o valor e escolha as moedas de conversão</string>
+    <string name="imagem_bandeira_pais_moeda">Imagem bandeira país moeda</string>
+    <string name="initial_value">1.000,00</string>
+    <string name="btn_tentar_novamente">Tentar Novamente</string>
+    <string name="tvsubtitle_string">Não foi possível carregar a lista de tipos monetários. \n Verifique sua conexão com a internet e tente novamente.</string>
+    <string name="tvtitle_string">Ops.. Houve uma falha!</string>
+</resources>
